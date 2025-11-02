@@ -1,3 +1,3 @@
-module hello_world
+module go-study
 
 go 1.24.4
